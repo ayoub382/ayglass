@@ -36,7 +36,7 @@ External dependencies	None
 3. Drag TeinteDuo.app into the Applications folder.
 4. Eject the mounted disk image.
 5. Open TeinteDuo from your Applications folder.
-6. Grant Screen Recording permission under System Settings → Privacy & Security → Screen & System Audio Recording.
+6. Grant Screen Recording permission under System Settings →accessibilty → Privacy & Security → Screen & System Audio Recording.
 7. Click Quit & Reopen if prompted.
 8. Enter full-screen mode in any application and enjoy the adaptive menu bar.
    
