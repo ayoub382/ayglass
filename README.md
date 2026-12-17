@@ -9,7 +9,8 @@ Features
 - Fast response — Updates colors at a target interval of 150 milliseconds.
 - Privacy-friendly — Processes screen colors locally without storing screenshots or transmitting data.
 - Universal compatibility — Built for both Apple Silicon and Intel Macs running macOS 14 or later.
-  
+  <img width="2304" height="1116" alt="image" src="https://github.com/user-attachments/assets/dc8aed4b-5166-4aa6-97b4-f51c5c6cbcb1" />
+
 **How it works**
 AyGlass uses Apple's ScreenCaptureKit to analyze a small area beneath the menu bar, determine its dominant background color, and dynamically apply a matching overlay. Each full-screen workspace can maintain its own independent color.
 Requirements
